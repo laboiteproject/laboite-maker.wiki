@@ -30,7 +30,7 @@ D8 <=> CS
 D5 <=> CLK
 
 
-![Shéma électronique](https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/laboite_bb.png)
+![Shéma électronique](https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/laboite_bb_1.png)
 
 
 # Configuration du NodeMCU
