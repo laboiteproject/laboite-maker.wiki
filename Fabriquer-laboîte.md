@@ -17,6 +17,14 @@ TODO
 
 # Branchement électronique
 
+NodeMCU <=> Matrice LED
+Vin <=> VCC
+GND <=> GND
+D7 <=> DIN
+D8 <=> CS
+D5 <=> CLK
+
+
 ![Shéma électronique](https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/laboite_bb.png)
 
 
