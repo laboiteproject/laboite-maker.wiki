@@ -12,7 +12,13 @@ Voici la liste du matériel électronique nécessaire pour fabriquer votre boît
 C'est tout !
 
 ## Pièces imprimées
+
+TODO
+
 # Branchement électronique
+
+
+
 # Configuration du NodeMCU
 ## Chargement du micrologiciel
 ## Configuration du micrologiciel
