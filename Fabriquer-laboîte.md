@@ -18,10 +18,15 @@ TODO
 # Branchement électronique
 
 NodeMCU <=> Matrice LED
+
 Vin <=> VCC
+
 GND <=> GND
+
 D7 <=> DIN
+
 D8 <=> CS
+
 D5 <=> CLK
 
 
