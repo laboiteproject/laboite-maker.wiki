@@ -5,4 +5,4 @@
 # Configuration du NodeMCU
 ## Chargement du micrologiciel
 ## Configuration du micrologiciel
-# Configuration de laboîte
+# Configuration de laboîte en ligne
