@@ -17,7 +17,7 @@ TODO
 
 # Branchement électronique
 
-!(Shéma électronique)[https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/laboite_bb.png]
+![Shéma électronique](https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/laboite_bb.png)
 
 
 # Configuration du NodeMCU
