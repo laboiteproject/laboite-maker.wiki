@@ -78,7 +78,7 @@ Dans le firmware, entrez la clé d'API :
 
     Lenuage lenuage(
       "http://dev.laboite.pro",                 // server url
-      "",   // api key
+      "c970114b-3535-4675-a6c4-6395247942b9",   // api key
       // the server ssl fingerprint is needed for a HTTPS connection
       // get it using the following command in a terminal:
       // echo | openssl s_client -connect redgick.com:443 |& openssl x509 -fingerprint -noout
