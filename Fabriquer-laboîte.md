@@ -44,5 +44,12 @@ Pour cela, il faut :
 Si le programme **Blink** (Fichier - Exemples - 01.Basics - Blink) fonctionne sur votre NodeMCU, vous êtes prêt à configurer votre NodeMCU pour laboite.
 
 ## Chargement du micrologiciel
+
+Commencez par télécharger 3 fichiers zip :
+
+* [Programme principal de laboite](https://github.com/jlebunetel/ESP8266LenuageCore/archive/master.zip)
+* [Programme permettant de gérer l'affichage de laboite](https://github.com/jlebunetel/ESP8266LaboiteScreen/archive/master.zip)
+* [Programme permettant de gérer un affichage LED](https://github.com/jlebunetel/ESP8266LaboiteMAX72XX/archive/master.zip)
+
 ## Configuration du micrologiciel
 # Configuration de laboîte en ligne
