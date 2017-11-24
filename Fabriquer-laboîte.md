@@ -91,6 +91,12 @@ Dans le firmware, entrez la clé d'API à la ligne : *"c970114b-3535-4675-a6c4-6
     
 ## Connexion à laboîte
 
+Lorsque le NodeMCU démarre, il tente de se connecter à un réseau WIFI. S'il n'y parvient pas (ce qui est le cas au premier démarrage), il démarre alors en mode **captif**. C'est à dire qu'une page WEB d'information sera chargée à la connexion.
+
+* Démarrer le NodeMCU
+* Avec une autre machine (ordinateur ou téléphone), se connecter au réseau WIFI (SSID) **laboite**
+
+
 ## Configuration du WIFI de laboite
 
 # Configuration de laboîte en ligne
