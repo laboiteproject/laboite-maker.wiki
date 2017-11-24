@@ -62,4 +62,6 @@ Si tout c'est bien passé, un menu a été créé : *Fichier - Exemples - ESP826
 ![Screen1](https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/load_sample.png)
 
 ## Configuration du micrologiciel
+
+
 # Configuration de laboîte en ligne
