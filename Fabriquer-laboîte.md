@@ -57,7 +57,9 @@ Il faut maintenant importer les bibliothèques téléchargées dans l'environnem
 * Pointez vers l'un des fichiers zip téléchargé
 * Répétez l'opération pour les deux autres fichiers
 
-Si tout  
+Si tout c'est bien passé, un menu a été créé : *Fichier - Exemples - ESP8266LanguageCore-master*
+
+![Screen1](https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/load_sample.png)
 
 ## Configuration du micrologiciel
 # Configuration de laboîte en ligne
