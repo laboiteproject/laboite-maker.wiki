@@ -97,7 +97,7 @@ Lorsque le NodeMCU démarre, il tente de se connecter à un réseau WIFI. S'il n
 * Avec une autre machine (ordinateur ou téléphone), se connecter au réseau WIFI (SSID) **laboite**
 * Ouvrez un navigateur, la page suivante doit s'afficher
 
-![SSID]()
+![SSID](https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/ssid.png)
 
 * Cliquer sur le bouton **Configure WIFI**
 
