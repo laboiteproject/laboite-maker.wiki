@@ -51,7 +51,13 @@ Commencez par télécharger 3 fichiers zip :
 * [Programme permettant de gérer l'affichage de laboite](https://github.com/jlebunetel/ESP8266LaboiteScreen/archive/master.zip)
 * [Programme permettant de gérer un affichage LED](https://github.com/jlebunetel/ESP8266LaboiteMAX72XX/archive/master.zip)
 
-Dans le *Croquis - Inclure une bibliothèque - Ajouter la bibliothèque .zip ...*
+Il faut maintenant importer les bibliothèques téléchargées dans l'environnement de développement Arduino : 
+
+* Menu *Croquis - Inclure une bibliothèque - Ajouter la bibliothèque .zip ...*
+* Pointez vers l'un des fichiers zip téléchargé
+* Répétez l'opération pour les deux autres fichiers
+
+Si tout  
 
 ## Configuration du micrologiciel
 # Configuration de laboîte en ligne
