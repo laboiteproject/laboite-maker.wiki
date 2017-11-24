@@ -72,8 +72,18 @@ Il faut maintenant configurer le firmware avec un clé d'API. Si vous n'avez pas
 
 ![API](https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/api_key1.png)
 
-## Configuration du micrologiciel
+## Configuration du firmware
 
+Dans le firmware, entrez la clé d'API : 
 
+    Lenuage lenuage(
+      "http://dev.laboite.pro",                 // server url
+      "",   // api key
+      // the server ssl fingerprint is needed for a HTTPS connection
+      // get it using the following command in a terminal:
+      // echo | openssl s_client -connect redgick.com:443 |& openssl x509 -fingerprint -noout
+      "09:02:E4:52:CA:EE:45:EB:EC:93:4B:46:91:63:87:62:81:BC:93:78"
+    );
+    
 
 # Configuration de laboîte en ligne
