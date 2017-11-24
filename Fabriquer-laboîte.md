@@ -68,7 +68,9 @@ Il faut maintenant configurer le firmware avec un clé d'API. Si vous n'avez pas
 * Créer un compte
 * Lorsque vous êtes connectés, cliquez sur le lien [Mes boîtes](http://dev.laboite.pro/boites/)
 * Bouton *Ajouter boîte*
+* Copier l'url pour obtenir la clé
 
+![API](https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/api_key1.png)
 
 ## Configuration du micrologiciel
 
