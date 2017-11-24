@@ -74,7 +74,7 @@ Il faut maintenant configurer le firmware avec un clé d'API. Si vous n'avez pas
 
 ## Configuration du firmware
 
-Dans le firmware, entrez la clé d'API : 
+Dans le firmware, entrez la clé d'API à la ligne : *"c970114b-3535-4675-a6c4-6395247942b9",   // api key* : 
 
     Lenuage lenuage(
       "http://dev.laboite.pro",                 // server url
