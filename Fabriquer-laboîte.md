@@ -38,8 +38,8 @@ La carte NodeMCU peut fonctionner de la même manière qu'un Arduino classique. 
 
 Pour cela, il faut : 
 
-* Installer l'environnement de développement d'Arduino
-* Installer les driver de la carte NodeMCU
+* Installer [l'environnement de développement d'Arduino (IDE)](https://www.arduino.cc/en/main/software)
+* Installer [les driver de la carte NodeMCU sur l'IDE Arduino](http://www.instructables.com/id/Quick-Start-to-Nodemcu-ESP8266-on-Arduino-IDE/)
 
 ## Chargement du micrologiciel
 ## Configuration du micrologiciel
