@@ -58,6 +58,7 @@ Il faut maintenant importer les bibliothèques téléchargées dans l'environnem
 * Répétez l'opération pour les deux autres fichiers
 
 TODO : Installation de la bibliothèque WifiManager
+TODO : Installation de la bibliothèque ArduinoJSON
 
 Si tout c'est bien passé, un menu a été créé : *Fichier - Exemples - ESP8266LanguageCore-master*
 
