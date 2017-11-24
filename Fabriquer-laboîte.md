@@ -34,6 +34,13 @@ D5 <=> CLK
 
 
 # Configuration du NodeMCU
+La carte NodeMCU peut fonctionner de la même manière qu'un Arduino classique. Vous allez donc utiliser l'environnement de développement d'Arduino pour charger le firmware laboite sur la carte NodeMCU.
+
+Pour cela, il faut : 
+
+* Installer l'environnement de développement d'Arduino
+* Installer les driver de la carte NodeMCU
+
 ## Chargement du micrologiciel
 ## Configuration du micrologiciel
 # Configuration de laboîte en ligne
