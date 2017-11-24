@@ -89,5 +89,8 @@ Dans le firmware, entrez la clé d'API à la ligne : *"c970114b-3535-4675-a6c4-6
       "09:02:E4:52:CA:EE:45:EB:EC:93:4B:46:91:63:87:62:81:BC:93:78"
     );
     
+## Connexion à laboîte
+
+## Configuration du WIFI de laboite
 
 # Configuration de laboîte en ligne
