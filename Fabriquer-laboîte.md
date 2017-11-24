@@ -61,7 +61,17 @@ Si tout c'est bien passé, un menu a été créé : *Fichier - Exemples - ESP826
 
 ![Screen1](https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/load_sample.png)
 
+## Récupérer une clé d'API
+Il faut maintenant configurer le firmware avec un clé d'API. Si vous n'avez pas encore de clé API, vous pouvez en récupérer une en vous créant un compte laboite :
+
+* Rendez-vous sur le site de configuratio de [laboite](http://dev.laboite.pro/)
+* Créer un compte
+* Lorsque vous êtes connectés, cliquez sur le lien [Mes boîtes](http://dev.laboite.pro/boites/)
+* Bouton *Ajouter boîte*
+
+
 ## Configuration du micrologiciel
+
 
 
 # Configuration de laboîte en ligne
