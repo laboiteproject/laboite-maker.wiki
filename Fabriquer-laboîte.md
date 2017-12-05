@@ -30,7 +30,7 @@ D8 <=> CS
 D5 <=> CLK
 
 
-![Shéma électronique](https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/laboite_bb_1.png)
+![Shéma électronique](https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/images/laboite_bb_1.png)
 
 
 # Configuration du NodeMCU
@@ -63,7 +63,7 @@ TODO : Installation de la bibliothèque ArduinoJSON
 
 Si tout c'est bien passé, un menu a été créé : *Fichier - Exemples - ESP8266LanguageCore-master*
 
-![Screen1](https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/load_sample.png)
+![Screen1](https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/images/load_sample.png)
 
 ## Récupérer une clé d'API
 Il faut maintenant configurer le firmware avec un clé d'API. Si vous n'avez pas encore de clé API, vous pouvez en récupérer une en vous créant un compte laboite :
@@ -74,7 +74,7 @@ Il faut maintenant configurer le firmware avec un clé d'API. Si vous n'avez pas
 * Bouton *Ajouter boîte*
 * Copier l'url pour obtenir la clé
 
-![API](https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/api_key1.png)
+![API](https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/images/api_key1.png)
 
 ## Configuration du firmware
 
@@ -97,7 +97,7 @@ Lorsque le NodeMCU démarre, il tente de se connecter à un réseau WIFI. S'il n
 * Avec une autre machine (ordinateur ou téléphone), se connecter au réseau WIFI (SSID) **laboite**
 * Ouvrez un navigateur, la page suivante doit s'afficher
 
-![SSID](https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/ssid.png)
+![SSID](https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/images/ssid.png)
 
 * Cliquer sur le bouton **Configure WIFI**
 
