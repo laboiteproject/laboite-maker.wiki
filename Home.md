@@ -13,6 +13,16 @@ Microcontrôleur  | Prix | Testé
 [LOLIN D32](https://www.aliexpress.com/store/product/WEMOS-LOLIN32-V1-0-0-wifi-bluetooth-board-based-ESP-32-4MB-FLASH/1331105_32808551116.html) | ~6€ | ⛔️
 
 ## Matrices de LED
-<img src="https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/images/esp.png" width="62">
+<img src="https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/images/matrix.png" width="360">
 
-Ce microcontrôleur est le cerveau de laboîte, il récupère depuis [lenuage.io](http://lenuage.io/) les informations à afficher puis transmet ces données aux matrices de LED. Les modèles de microcontrôleur compatibles sont les suivants :
+Les matrices de LEDs permettent l'affichage des informations envoyées par le microcontrôleur. Chacune des 8 matrices est constituée de 64 LED pilotées par un circuit intégré appelé MAX7219. L'écran formé par ces 8 matrices comptera donc 512 LED pilotables individuellement et la luminosité de l'écran pourra être ajusté (16 niveaux de luminosité).
+
+## Boîtier imprimé en 3D
+<img src="https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/images/enclosure.png" width="390">
+
+L'écran de laboîte sera encadré par un boitier imprimé en 3D permettant de donner une rigidité à l'ensemble. Deux ouvertures sont présentes sur le côté pour laisser passer les fils des matrices et deux encoches sont présentes sur la face avant pour fixer le protège écran en PMMA.
+
+## Protège écran en PMMA
+<img src="https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/images/enclosure.png" width="390">
+
+L'écran de laboîte sera protégé par une pièce de PMMA découpée au laser et viendra s'enficher sur le boitier imprimé en 3D.
