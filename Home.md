@@ -23,6 +23,6 @@ Les matrices de LEDs permettent l'affichage des informations envoyées par le mi
 L'écran de laboîte sera encadré par un boitier imprimé en 3D permettant de donner une rigidité à l'ensemble. Deux ouvertures sont présentes sur le côté pour laisser passer les fils des matrices et deux encoches sont présentes sur la face avant pour fixer le protège écran en PMMA.
 
 ## Protège écran en PMMA
-<img src="https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/images/enclosure.png" width="390">
+<img src="https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/images/pmma.png" width="352">
 
 L'écran de laboîte sera protégé par une pièce de PMMA découpée au laser et viendra s'enficher sur le boitier imprimé en 3D.
