@@ -4,7 +4,7 @@ Ce tutoriel est composé de plusieurs étapes regroupées en deux sections :
 * Une section **« code »** reprenant les étapes nécessaires à la programmation du microcontrôleur
 
 ## Assemblage
-1. La première étape consiste à souder le connecteur 5 broches sécables sur un des modules « 4 matrices de LEDs » comme suit : (cette étape permet de pouvoir chaîner les deux modules et ne sera pas nécessaire si vous disposez d’un seul module)
+1. La première étape consiste à souder le connecteur « 5 broches sécable » sur un des modules « 4 matrices de LEDs » comme suit : (cette étape permet de pouvoir chaîner les deux modules et ne sera pas nécessaire si vous disposez d’un seul module)
 2. Vous pouvez ensuite insérer le/les modules « 4 matrices de LEDs » dans le boîtier imprimé en 3D en vérifiant que les connecteurs extérieurs passent par les trous sur le côté (si vous disposez de deux modules « 4 matrices de LEDs », le module où vous avez soudé le connecteur doit se trouver en haut)
 3. Connectez ensuite le microcontrôleur avec le/les matrices de LEDs comme suit :
 
@@ -34,3 +34,17 @@ Notez que vous devez connecter le module « 4 matrices de LEDs » du haut à cel
    * [Adafruit GFX Library](https://github.com/adafruit/Adafruit-GFX-Library): librairie graphique  
    * X Window System bitmap font: police de caractère personnalisée (à placer dans le répertoire `/Fonts` de la librairie Adafruit GFX)
    * [Max72xxPanel Library](https://github.com/markruys/arduino-Max72xxPanel): librairie graphique spécifique aux modules « 4 matrices de LEDs »
+3. Ouvrez le programme `laboiteMaker.ino` et modifier les identifiants de votre wifi ainsi que la clé d'API de votre boîte afin qu'elles correspondent à votre réseau et à votre boîte :
+
+```c
+// wifi network params
+char ssid[] = "";
+char pass[] = "";
+
+// lenuage params
+char hostName[] = "lenuage.io";
+char apikey[]   = "";
+```
+
+4. Enfin, cliquez sur le bouton **Téléverser** et attendez que votre boîte démarre !
+5. Prenez un thé 🍵, vous le méritez bien!
