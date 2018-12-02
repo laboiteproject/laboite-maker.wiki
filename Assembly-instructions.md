@@ -16,11 +16,21 @@ Module « 4 matrices de LEDs »  |  Microcontrôleur
 `CLK`  |  `SCK`
 `CS`   |  `A5`
 
+![Connexions entre le microcontrôleur et le(s) module(s) « 4 matrices de LEDs »](https://github.com/laboiteproject/laboite-maker/raw/master/images/laboite_maker_bb.svg)
+
 Notez que vous devez connecter le module « 4 matrices de LEDs » du haut à celui du bas (si vous disposez de deux modules)
 
-1. Placer la plaque de PMMA découpée au laser sur le boîtier imprimé en 3D
-1. Enfin, branchez le port USB du microcontrôleur à votre ordinateur et passez à la section « code »
+4. Placer la plaque de PMMA découpée au laser sur le boîtier imprimé en 3D
+5. Enfin, branchez le port USB du microcontrôleur à votre ordinateur et passez à la section « code »
 
 # Code
-1. Suivez le [tutoriel](https://github.com/laboiteproject/lenuage/wiki/Guide) création de compte sur https://lenuage.io/
-2. 
+1. Suivez le [tutoriel](https://github.com/laboiteproject/lenuage/wiki/Guide) de création de compte sur https://lenuage.io/. Ce site permet permet la configuration de votre boîtes et des informations qui seront affichées par celle-ci.
+2. Télécharger les bibliothèques Arduino nécessaires au bon fonctionnement de votre boîte en utilisant le « Gestionnaire de bibliothèque » du logiciel Arduino
+
+![](https://github.com/laboiteproject/laboite-maker/raw/master/images/install_library.gif)
+
+(ou en cliquant sur les liens ci-dessous) :
+   * [laboîte maker Library](https://github.com/laboiteproject/laboite-maker/archive/master.zip): librairie principale à déziper dans le répertoire `/libraries` de votre logiciel Arduino
+   * [Adafruit GFX Library](https://github.com/adafruit/Adafruit-GFX-Library): librairie graphique  
+   * X Window System bitmap font: police de caractère personnalisée (à placer dans le répertoire `/Fonts` de la librairie Adafruit GFX)
+   * [Max72xxPanel Library](https://github.com/markruys/arduino-Max72xxPanel): librairie graphique spécifique aux modules « 4 matrices de LEDs »
