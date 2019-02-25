@@ -13,7 +13,7 @@ Microcontrôleur  | Prix | Testé
 [Adafruit HUZZAH32 – ESP32 Feather Board](https://www.adafruit.com/product/3405) | ~24€ | ✅
 [SparkFun ESP32 Thing](https://www.sparkfun.com/products/13907) | ~24€ | ✅
 [NodeMCU ESP32](https://www.gotronic.fr/art-module-nodemcu-esp32-28407.htm) | ~12€ | ⛔️
-[LOLIN D32](https://www.aliexpress.com/store/product/WEMOS-LOLIN32-V1-0-0-wifi-bluetooth-board-based-ESP-32-4MB-FLASH/1331105_32808551116.html) | ~6€ | ⛔️
+[LOLIN D32](https://www.aliexpress.com/store/product/WEMOS-LOLIN32-V1-0-0-wifi-bluetooth-board-based-ESP-32-4MB-FLASH/1331105_32808551116.html) | ~6€ | ✅
 
 ## Matrices de LED
 <img src="https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/images/matrix.png" width="360">
