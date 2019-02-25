@@ -14,7 +14,7 @@ Module « 4 matrices de LEDs »  |  Microcontrôleur
 `GND`  |  `GND`
 `DIN`  |  `MOSI`
 `CLK`  |  `SCK`
-`CS`   |  `A5`
+`CS`   |  `4`
 
 ![Connexions entre le microcontrôleur et le(s) module(s) « 4 matrices de LEDs »](https://github.com/laboiteproject/laboite-maker/raw/master/images/laboite_maker_bb.svg)
 
