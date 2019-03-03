@@ -37,6 +37,5 @@ Notez que vous devez connecter le module « 4 matrices de LEDs » du haut à cel
 3. Téléversez le programme [laboiteMaker.ino](https://github.com/laboiteproject/laboite-maker/blob/master/examples/laboiteMaker/laboiteMaker.ino) et attendez que votre boîte démarre
 4. Une fois démarrer, vous devez utiliser le "Moniteur Série" du logiciel Arduino pour configurer votre boîte (**moniteur série : 115200 baud, Pas de retour à la ligne**) :
 - Pour configurer votre wifi, tapez le nom de votre réseau suivi de '/' suivi du mot de passe de votre réseau
-- Pour configurer votre clé d'API, copiez-collez la suite de caractères du site [lenuage.io](https://lenuage.io/boites/) correspondant à la clé d'API de votre boîte.
-Ces actions doivent être menées pendant que le logo Wifi de votre boîte clignote au démarrage
+- Pour configurer votre clé d'API, copiez-collez la suite de caractères du site [lenuage.io](https://lenuage.io/boites/) correspondant à la clé d'API de votre boîte (Ces actions doivent être menées pendant que le logo Wifi de votre boîte clignote au démarrage)
 5. Prenez un thé 🍵, vous le méritez bien!
