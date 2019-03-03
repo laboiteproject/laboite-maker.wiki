@@ -20,6 +20,11 @@ Microcontrôleur  | Prix | Testé
 
 Les matrices de LEDs permettent l'affichage des informations envoyées par le microcontrôleur. Chacune des 8 matrices est constituée de 64 LED pilotées par un circuit intégré appelé MAX7219. L'écran formé par ces 8 matrices comptera donc 512 LED pilotables individuellement et la luminosité de l'écran pourra être ajusté (16 niveaux de luminosité).
 
+Microcontrôleur  | Prix | Testé
+--|--|--
+[MAX7219 Dot Matrix Module Microcontroller 4 In One Display with 5P Line 4 in 1 Red](https://fr.aliexpress.com/item/MAX7219-Dot-Matrix-Module-For-Arduino-Microcontroller-4-In-One-Display-with-5P-Line/32789160918.html?spm=a2g0s.9042311.0.0.40696c37VE3oTG) | 2×4€ | ✅
+[MAX7219 Dot Matrix Module Microcontroller 4 In One Display with 5P Line 4 in 1 Green](https://fr.aliexpress.com/item/MAX7219-Dot-Matrix-Module-For-Arduino-Microcontroller-4-In-One-Display-with-5P-Line/32789160918.html?spm=a2g0s.9042311.0.0.40696c37VE3oTG) | 2×4€ | ✅
+
 ## Boîtier imprimé en 3D
 <img src="https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/images/enclosure.png" width="390">
 
