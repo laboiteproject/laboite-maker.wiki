@@ -34,17 +34,9 @@ Notez que vous devez connecter le module « 4 matrices de LEDs » du haut à cel
    * [Adafruit GFX Library](https://github.com/adafruit/Adafruit-GFX-Library): librairie graphique  
    * X Window System bitmap font: police de caractère personnalisée (à placer dans le répertoire `/Fonts` de la librairie Adafruit GFX)
    * [Max72xxPanel Library](https://github.com/markruys/arduino-Max72xxPanel): librairie graphique spécifique aux modules « 4 matrices de LEDs »
-3. Ouvrez le programme `laboiteMaker.ino` et modifier les identifiants de votre wifi ainsi que la clé d'API de votre boîte afin qu'elles correspondent à votre réseau et à votre boîte :
-
-```c
-// wifi network params
-char ssid[] = "";
-char pass[] = "";
-
-// lenuage params
-char hostName[] = "lenuage.io";
-char apikey[]   = "";
-```
-
-4. Enfin, cliquez sur le bouton **Téléverser** et attendez que votre boîte démarre !
+3. Téléversez le programme [laboiteMaker.ino](https://github.com/laboiteproject/laboite-maker/blob/master/examples/laboiteMaker/laboiteMaker.ino) et attendez que votre boîte démarre
+4. Une fois démarrer, vous devez utiliser le "Moniteur Série" du logiciel Arduino pour configurer votre boîte (moniteur série : 115200 baud, Pas de retour à la ligne) :
+    - Pour configurer votre wifi, tapez le nom de votre réseau suivi de '/' suivi du mot de passe de votre réseau
+    - Pour configurer votre clé d'API, copiez-collez la suite de caractères du site [lenuage.io](https://lenuage.io/boites/) correspondant à la clé d'API de votre boîte.
+Ces actions doivent être menées pendant que le logo Wifi de votre boîte clignote au démarrage de celle-ci
 5. Prenez un thé 🍵, vous le méritez bien!
