@@ -1,5 +1,5 @@
 Bienvenue sur le wiki laboîte maker !
-Pour consulter directement le [guide de montage](assembly-instructions), les instructions se trouvent [ici](assembly-instructions). Si vous souhaitez en savoir plus sur le kit, c'est en dessous que ça se passe : 
+Pour consulter directement le guide de montage, les instructions se trouvent [ici](assembly-instructions). Si vous souhaitez en savoir plus sur le kit, c'est en dessous que ça se passe : 
 
 La boîte maker se présente sous la forme d'un kit à monter soi-même composé de :
 
