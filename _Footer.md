@@ -1,0 +1,1 @@
+Les fichiers pour la fabrication de laboîte maker se trouvent sur le site [YouMagine](https://www.youmagine.com/designs/laboite-maker).
