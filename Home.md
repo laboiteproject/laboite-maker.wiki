@@ -28,9 +28,9 @@ Microcontrôleur  | Prix | Testé
 ## Boîtier imprimé en 3D
 <img src="https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/images/enclosure.png" width="390">
 
-L'écran de laboîte sera encadré par un boitier imprimé en 3D permettant de donner une rigidité à l'ensemble. Deux ouvertures sont présentes sur le côté pour laisser passer les fils des matrices et deux encoches sont présentes sur la face avant pour fixer le protège écran en PMMA.
+L'écran de laboîte sera encadré par un boitier imprimé en 3D permettant de donner une rigidité à l'ensemble. Deux ouvertures sont présentes sur le côté pour laisser passer les fils des matrices et deux encoches sont présentes sur la face avant pour fixer le protège écran en PMMA. Les fichiers pour la fabrication se trouvent [ici](https://www.youmagine.com/designs/laboite-maker).
 
 ## Protège écran en PMMA
 <img src="https://raw.githubusercontent.com/laboiteproject/laboite-maker/master/images/pmma.png" width="352">
 
-L'écran de laboîte sera protégé par une pièce de PMMA découpée au laser et viendra s'enficher sur le boitier imprimé en 3D.
+L'écran de laboîte sera protégé par une pièce de PMMA découpée au laser et viendra s'enficher sur le boitier imprimé en 3D. Les fichiers pour la fabrication se trouvent [ici](https://www.youmagine.com/designs/laboite-maker).
