@@ -31,6 +31,7 @@ Notez que vous devez connecter le module « 4 matrices de LEDs » du haut à cel
 
 (ou en cliquant sur les liens ci-dessous) :
    * [laboîte maker Library](https://github.com/laboiteproject/laboite-maker/archive/master.zip): librairie principale à déziper dans le répertoire `/libraries` de votre logiciel Arduino
+   * [ArduinoJson Library v5](https://github.com/bblanchon/ArduinoJson/tree/5.x): librairie de _parsing JSON_
    * [Adafruit GFX Library](https://github.com/adafruit/Adafruit-GFX-Library): librairie graphique  
    * X Window System bitmap font: police de caractère personnalisée (à placer dans le répertoire `/Fonts` de la librairie Adafruit GFX)
    * [Max72xxPanel Library](https://github.com/markruys/arduino-Max72xxPanel): librairie graphique spécifique aux modules « 4 matrices de LEDs »
